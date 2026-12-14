@@ -40,7 +40,7 @@
   },
   "devDependencies": {
     "@jest/globals": "^30.5.2",
-    "@rollup/plugin-commonjs": "^29.0.3",
+    "@rollup/plugin-commonjs": "^29.1.1",
     "@rollup/plugin-node-resolve": "^16.0.3",
     "@rollup/plugin-typescript": "^12.3.1",
     "@types/xml2js": "^0.4.14",
